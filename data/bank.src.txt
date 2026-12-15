@@ -1,0 +1,179 @@
+# Don't Jinx Larry question bank, compact source. `npm run build:bank` expands it to data/questions.json.
+#
+# One question per line:  tier | category | prompt | answers
+# Tiers: easy (12-30 answers), medium (6-11), hard (3-5), coin (exactly 2).
+# Answers are comma separated.  word            the accepted answer (lowercase, one word)
+#                               word+           also accept the regular plural (s / es / ies)
+#                               word=a/b/c+     also accept these spellings; a trailing + adds their plural
+# Synonyms of the same answer belong after "=", so they count as one answer. Different answers must not be synonyms.
+
+# ---------------------------------------------------------------- easy (12-30 answers)
+easy|animals|Name a farm animal|cow+=cattle/bull+/calf=calves, pig+=hog+, horse+, sheep=lamb+, goat+, chicken+=hen+, duck+, goose=geese, turkey+, donkey+, rooster+, llama+, alpaca+, rabbit+, mule+, ox=oxen
+easy|animals|Name a common pet|dog+=puppy=puppies, cat+=kitten+, fish, bird+, hamster+, rabbit+=bunny=bunnies, turtle+, snake+, lizard+, horse+, parrot+, goldfish, ferret+, mouse=mice, gerbil+, guineapig+, rat+
+easy|animals|Name a zoo animal|lion+, tiger+, bear+, elephant+, giraffe+, zebra+, monkey+, gorilla+, penguin+, hippo+=hippopotamus/hippopotamuses, rhino+=rhinoceros/rhinoceroses, kangaroo+, panda+, cheetah+, leopard+, flamingo+, crocodile+, camel+, otter+, seal+, koala+, ostrich+, wolf=wolves, snake+, alligator+, chimpanzee+=chimp+, orangutan+, peacock+
+easy|ocean|Name a sea creature|fish, shark+, whale+, dolphin+, octopus=octopuses/octopi, crab+, lobster+, jellyfish, starfish, seahorse+, turtle+, seal+, squid, shrimp, eel+, stingray+, clam+, oyster+, walrus=walruses, manatee+, orca+=killerwhale, otter+, penguin+
+easy|animals|Name a bird|robin+, eagle+, owl+, crow+, sparrow+, duck+, penguin+, parrot+, hawk+, pigeon+, seagull+=gull+, swan+, goose=geese, chicken+, ostrich+, flamingo+, peacock+, cardinal+, bluejay+, woodpecker+, hummingbird+, falcon+, vulture+, turkey+, canary=canaries, cuckoo+, raven+, finch+, pelican+
+easy|bugs|Name a bug|ant+, bee+=bumblebee+, fly=flies, butterfly=butterflies, spider+, mosquito+=mosquitoes, ladybug+=ladybird+, beetle+, grasshopper+, cricket+, wasp+=hornet+, moth+, dragonfly=dragonflies, caterpillar+, cockroach=cockroaches/roach=roaches, firefly=fireflies/lightningbug+, flea+, tick+, centipede+, worm+, termite+
+easy|animals|Name a reptile|snake+, lizard+, turtle+, tortoise+, crocodile+, alligator+=gator+, gecko+, iguana+, chameleon+, cobra+, python+, komodo=komododragon, viper+, rattlesnake+, boa+, skink+, anaconda+
+easy|animals|Name a baby animal|puppy=puppies/pup+, kitten+, calf=calves, lamb+, chick+, cub+, foal+=colt+, piglet+, duckling+, fawn+, joey+, tadpole+, kid+, bunny=bunnies, gosling+, cygnet+
+easy|food|Name a pizza topping|pepperoni+, cheese, mushroom+, sausage+, onion+, olive+, pepper+, pineapple+, bacon, ham, spinach, tomato=tomatoes, chicken, anchovy=anchovies, basil, garlic, beef
+easy|food|Name a fruit|apple+, banana+, orange+, grape+, strawberry+, pear+, peach+, cherry+, watermelon+, pineapple+, lemon+, mango+=mangoes, blueberry+, raspberry+, plum+, kiwi+, melon+, lime+, apricot+, coconut+, grapefruit+, blackberry+, cantaloupe+, papaya+, nectarine+, pomegranate+, fig+, cranberry+
+easy|food|Name a vegetable|carrot+, potato=potatoes, onion+, broccoli, corn, lettuce, cucumber+, peas=pea, spinach, celery, cabbage+, cauliflower, beans=bean, radish=radishes, asparagus, beet+, turnip+, zucchini+, kale, garlic, leek+, pepper+, squash=squashes, pumpkin+, eggplant+
+easy|food|Name a breakfast food|eggs=egg, bacon, toast, cereal+, pancakes=pancake, waffles=waffle, oatmeal=oats/porridge, sausage+, bagel+, muffin+, yogurt=yoghurt, donut+=doughnut+, biscuit+, croissant+, omelet+=omelette+, hashbrowns=hashbrown, granola, fruit, grits
+easy|food|Name a baked treat|cake+, pie+, cookie+, brownie+, cupcake+, muffin+, tart+, cobbler+, pastry=pastries, scone+, eclair+, macaron+, biscuit+, danish=danishes, strudel+, shortbread, cheesecake+
+easy|food|Name a type of pasta|spaghetti, macaroni, lasagna=lasagne, penne, ravioli, fettuccine=fettucine, linguine, rigatoni, fusilli, tortellini, ziti, orzo, noodles=noodle, rotini, farfalle=bowtie/bowties, vermicelli, tagliatelle, cannelloni, gnocchi, angelhair
+easy|plants|Name a flower|rose+, tulip+, daisy+, sunflower+, lily+, daffodil+, orchid+, violet+, poppy+, carnation+, lavender, marigold+, iris+, pansy+, peony+, jasmine, dandelion+, lilac+, petunia+, hyacinth+, lotus+, geranium+, zinnia+, hibiscus+, magnolia+, chrysanthemum+
+easy|plants|Name a tree|oak+, maple+, pine+, birch+, palm+, willow+, elm+, cedar+, apple+, cherry+, fir+, spruce+, redwood+, cypress+, walnut+, beech+, ash+, aspen+, poplar+, sycamore+, magnolia+, banyan+, eucalyptus, juniper+, hickory+, sequoia+
+easy|sports|Name a sport|soccer, football, basketball, baseball, tennis, golf, hockey, swimming=swim, volleyball, rugby, cricket, boxing, wrestling, skiing=ski, running=run/track, gymnastics, cycling=biking, badminton, softball, skating, surfing, karate, archery, bowling, lacrosse, rowing, fencing, diving, snowboarding
+easy|school|Name a school subject|math=maths/mathematics, science, history, english=grammar/literature, art, music, reading, writing, geography, gym=pe/physicaleducation, spelling, chemistry, biology, physics, algebra, geometry, drama, spanish, french, calculus, health, economics
+easy|school|Name a school supply|pencil+, pen+, eraser+, ruler+, notebook+, backpack+=bookbag+, crayon+, marker+, glue, scissors, paper+, binder+, folder+, calculator+, highlighter+, stapler+, tape, sharpener+, chalk, textbook+, compass=compasses, protractor+, paperclip+, lunchbox=lunchboxes
+easy|home|Name a piece of furniture|chair+, table+, couch=couches/sofa+, bed+, desk+, bookshelf=bookshelves/shelf=shelves, dresser+, stool+, bench=benches, cabinet+, wardrobe+, nightstand+, ottoman+, recliner+, futon+, crib+, armchair+, bunkbed+
+easy|home|Name something in a kitchen|fridge+=refrigerator/refrigerators, oven+, stove+, sink+, microwave+, toaster+, table+, chair+, knife=knives, spoon+, fork+, plate+, cup+, bowl+, pan+, pot+, blender+, dishwasher+, cabinet+, counter+, kettle+, mixer+, freezer+, drawer+, whisk+, spatula+
+easy|home|Name something in a bathroom|sink+, toilet+, tub+=bathtub+, shower+, mirror+, towel+, soap, toothbrush=toothbrushes, toothpaste, shampoo, comb+, brush=brushes, faucet+, plunger+, razor+, floss, scale+, curtain+, rug+, conditioner, lotion+, hairdryer+, tissue+
+easy|tools|Name a tool|hammer+, screwdriver+, wrench=wrenches, saw+=hacksaw+, drill+, pliers=plier, shovel+, rake+, axe+=ax=axes, chisel+, level+, ladder+, wheelbarrow+, hoe+, crowbar+, sander+, file+, mallet+, tape=tapemeasure, clamp+, chainsaw+
+easy|music|Name a musical instrument|piano+, guitar+, drums=drum, violin+, trumpet+, flute+, saxophone+=sax=saxes, clarinet+, trombone+, harp+, cello+, bass=basses, tuba+, banjo+, ukulele+, xylophone+, accordion+, harmonica+, oboe+, bagpipes=bagpipe, keyboard+, tambourine+, triangle+, recorder+, bassoon+, organ+, viola+, maracas, cymbals=cymbal
+easy|music|Name a type of music|rock, pop, jazz, country, classical, rap, blues, reggae, metal, folk, disco, opera, hiphop, punk, soul, techno, funk, gospel, latin, electronic=edm, rnb
+easy|transport|Name a vehicle|car+, bus=buses, train+, plane+=airplane+/jet+, boat+, bike+=bicycle+, truck+, motorcycle+, helicopter+, ship+, subway+, taxi=taxis/cab+, van+, scooter+, tractor+, ambulance+, submarine+, rocket+, skateboard+, wagon+, canoe+, tram+, jeep+, limo+=limousine+, ferry=ferries, firetruck+, sled+, trolley+
+easy|transport|Name a part of a car|wheel+, tire+, door+, window+, seat+, engine+, mirror+, trunk+, hood+, bumper+, headlight+, brake+, horn+, radio+, seatbelt+, dashboard+, pedal+, windshield+, wiper+, battery=batteries
+easy|weather|Name a type of weather|rain, snow, sun=sunny/sunshine, wind=windy, cloud=cloudy/clouds, storm+=stormy, fog=foggy, hail, thunder, lightning, tornado+=tornadoes/twister+, hurricane+, drizzle, sleet, blizzard+, heat, frost, mist=misty, humidity=humid, breeze, thunderstorm+
+easy|time|Name a month of the year|january=jan, february=feb, march=mar, april=apr, may, june=jun, july=jul, august=aug, september=sept/sep, october=oct, november=nov, december=dec
+easy|body|Name a body part you can see|head+, arm+, leg+, hand+, foot=feet, eye+, ear+, nose+, mouth+, finger+, toe+, knee+, elbow+, shoulder+, neck+, back+, stomach=stomachs=belly=bellies=tummy=tummies, chest+, hair, teeth=tooth, tongue+, face+, hip+, ankle+, wrist+, thumb+, chin+, lip+, cheek+
+easy|clothing|Name an item of clothing|shirt+=tshirt+, pants=trousers, shoes=shoe/sneakers/sneaker, socks=sock, hat+=cap+, jacket+, dress=dresses, skirt+, coat+, gloves=glove, scarf=scarves, shorts, sweater+, jeans, boots=boot, belt+, tie+, pajamas=pjs, sandals=sandal, hoodie+, underwear, mittens=mitten, vest+, suit+, blouse+, leggings, cardigan+
+easy|jobs|Name a common job|doctor+, teacher+, nurse+, firefighter+, police=policeman/policemen/policewoman/cop+/officer+, farmer+, chef+, pilot+, lawyer+, engineer+, dentist+, plumber+, carpenter+, artist+, singer+, actor+, driver+, cashier+, mechanic+, builder+, scientist+, librarian+, baker+, barber+, soldier+, janitor+, electrician+, waiter+=waitress=waitresses
+easy|shapes|Name a shape|circle+, square+, triangle+, rectangle+, oval+, star+, heart+, diamond+, pentagon+, hexagon+, octagon+, cube+, sphere+, cone+, cylinder+, pyramid+, crescent+, rhombus=rhombuses, trapezoid+, cross=crosses, spiral+, arrow+
+easy|family|Name a family member|mother+=mom+/mommy/mama/mum+, father+=dad+/daddy/papa, sister+, brother+, grandmother+=grandma+/granny/nana, grandfather+=grandpa+/granddad/papaw, aunt+, uncle+, cousin+, son+, daughter+, niece+, nephew+, wife=wives, husband+, parent+, child=children, twin+
+easy|feelings|Name a feeling|happy, sad, angry=mad, scared=afraid/frightened, excited, tired=sleepy, nervous=anxious/worried, proud, bored, lonely, jealous=envious, surprised=shocked, confused, calm=relaxed, embarrassed, grateful=thankful, hopeful, silly, shy, curious, grumpy
+easy|buildings|Name a type of building|house+, school+, hospital+, church+, store+=shop+, library=libraries, castle+, museum+, bank+, hotel+, barn+, factory=factories, garage+, apartment+, mall+, temple+, stadium+, airport+, restaurant+, cabin+, skyscraper+, tower+, theater+=theatre+/cinema, office+, warehouse+, lighthouse+, mansion+, mosque+, synagogue+
+easy|geography|Name a body of water|ocean+, sea+, lake+, river+, pond+, stream+, creek+, bay+, lagoon+, pool+, canal+, brook+, gulf+, harbor+=harbour+, reservoir+, fjord+, puddle+, strait+
+easy|geography|Name a landform|mountain+, hill+, valley+, canyon+, cliff+, cave+, island+, volcano+=volcanoes, desert+, plain+, plateau+, glacier+, peninsula+, dune+, cape+, reef+, delta+, ridge+, beach+, mesa+, basin+
+easy|nature|Name something you see in the sky|sun, moon, star+, cloud+, plane+=airplane+/jet+, bird+, rainbow+, kite+, balloon+, helicopter+, comet+, lightning, rocket+, meteor+, drone+, fireworks, satellite+, blimp+
+easy|stories|Name a fairy tale creature|dragon+, unicorn+, fairy=fairies, elf=elves, giant+, goblin+, mermaid+, troll+, witch=witches, wizard+, ogre+, gnome+, dwarf=dwarves/dwarfs, ghost+, vampire+, werewolf=werewolves, pixie+, centaur+, phoenix=phoenixes, genie+
+easy|prehistoric|Name a dinosaur|trex=tyrannosaurus/tyrannosaurusrex/trexes, triceratops, stegosaurus=stegosauruses, velociraptor+=raptor+, brachiosaurus, diplodocus, ankylosaurus, spinosaurus, allosaurus, apatosaurus=brontosaurus, iguanodon, parasaurolophus, pachycephalosaurus, dilophosaurus
+easy|language|Name a Greek letter|alpha, beta, gamma, delta, epsilon, zeta, eta, theta, iota, kappa, lambda, mu, nu, xi, omicron, pi, rho, sigma, tau, upsilon, phi, chi, psi, omega
+easy|party|Name something at a birthday party|cake+, candles=candle, balloons=balloon, presents=present/gifts/gift, music, games=game, hats=hat, pinata+, cards=card, streamers=streamer, confetti, clown+, friends=friend, food, icecream, decorations=decoration, pizza
+easy|toys|Name a toy|doll+, ball+, blocks=block, puzzle+, teddy=teddybear/teddybears, robot+, kite+, yoyo+, truck+, car+, train+, drum+, marbles=marble, bubbles=bubble, rattle+, jumprope+
+easy|colors|Name a crayon color|red, orange, yellow, green, blue, purple=violet, pink, brown, black, white, gray=grey, tan, gold, silver, turquoise, magenta, maroon, peach
+
+# ---------------------------------------------------------------- medium (6-11 answers)
+medium|time|Name a day of the week|monday=mon/mondays, tuesday=tue/tues/tuesdays, wednesday=wed/wednesdays, thursday=thu/thur/thurs/thursdays, friday=fri/fridays, saturday=sat/saturdays, sunday=sun/sundays
+medium|geography|Name a continent|asia, africa, europe, antarctica, australia=oceania, america=americas/northamerica/southamerica
+medium|colors|Name a primary or secondary color|red, blue, yellow, green, orange, purple=violet
+medium|colors|Name a color of the rainbow|red, orange, yellow, green, blue, indigo, violet=purple
+medium|time|Name a time of day|morning, afternoon, evening, night=nighttime, noon=midday, midnight, dawn=sunrise/daybreak, dusk=sunset/twilight
+medium|shapes|Name a 3D shape|cube+, sphere+, cone+, cylinder+, pyramid+, prism+=cuboid+
+medium|time|Name a unit of time|second+, minute+, hour+, day+, week+, month+, year+, decade+, century=centuries, millennium=millennia
+medium|games|Name a chess piece|king+, queen+, rook+=castle+, bishop+, knight+, pawn+
+medium|directions|Name a compass direction|north=n, south=s, east=e, west=w, northeast=ne, northwest=nw, southeast=se, southwest=sw
+medium|games|Name a number on a standard die|one=1, two=2, three=3, four=4, five=5, six=6
+medium|feelings|Name a basic emotion|joy=happy/happiness, sadness=sad, anger=angry/mad, fear=scared/afraid, disgust=disgusted, surprise=surprised/shocked
+medium|plants|Name a part of a plant|root+, stem+, leaf=leaves, flower+, seed+, petal+, bud+
+medium|plants|Name a part of a tree|trunk+, branch=branches/limb+, leaf=leaves, root+, bark, twig+, canopy=canopies
+medium|clothing|Name a type of shoe|sneakers=sneaker, boots=boot, sandals=sandal, slippers=slipper, heels=heel, loafers=loafer, flipflops=flipflop, cleats=cleat, clogs=clog, flats=flat
+medium|food|Name a way to cook eggs|scrambled, fried=sunnyside, boiled=hardboiled/softboiled, poached, omelet=omelette, deviled
+medium|food|Name a way to cook food|bake=baking/baked, boil=boiling/boiled, fry=frying/fried, grill=grilling/grilled/barbecue/bbq, roast=roasting/roasted, steam=steaming/steamed, simmer, saute=sauteing/sauteed, broil, toast=toasting/toasted, microwave=microwaving/microwaved
+medium|home|Name a kitchen appliance|oven+, stove+=range, fridge+=refrigerator/refrigerators, microwave+, toaster+, blender+, dishwasher+, mixer+, freezer+, kettle+, coffeemaker+
+medium|drinks|Name a hot drink|coffee, tea, cocoa=hotchocolate/hotcocoa, cider, latte, cappuccino, espresso, chai, mocha
+medium|food|Name a citrus fruit|orange+, lemon+, lime+, grapefruit+, tangerine+, clementine+, pomelo+, kumquat+, mandarin+
+medium|food|Name a berry|strawberry+, blueberry+, raspberry+, blackberry+, cranberry+, gooseberry+, elderberry+, boysenberry+, mulberry+, huckleberry+, lingonberry+
+medium|nature|Name a natural disaster|earthquake+, tornado+=tornadoes, hurricane+, flood+, wildfire+, tsunami+, volcano=volcanoes/eruption+, avalanche+, drought+, blizzard+, landslide+
+medium|buildings|Name a building on a farm|barn+, silo+, coop+=henhouse+, stable+, shed+, farmhouse+, greenhouse+
+medium|school|Name a part of a book|cover+, page+, spine+=binding, chapter+, title+, index=indexes, glossary=glossaries, contents
+medium|animals|Name a pet bird|parrot+, parakeet+=budgie+/budgerigar+, canary=canaries, cockatiel+, finch+, lovebird+
+medium|animals|Name a big cat|lion+, tiger+, leopard+=snowleopard, cheetah+, jaguar+, cougar+=puma+/mountainlion, panther+, lynx=lynxes
+medium|animals|Name a rodent|mouse=mice, rat+, squirrel+, hamster+, gerbil+, chipmunk+, beaver+, porcupine+, capybara+, guineapig+
+medium|animals|Name a primate|monkey+, gorilla+, chimpanzee+=chimp+, orangutan+, baboon+, lemur+, gibbon+, bonobo+, ape+
+medium|animals|Name an amphibian|frog+, toad+, salamander+, newt+, axolotl+, caecilian+
+medium|animals|Name a marsupial|kangaroo+, koala+, wombat+, opossum+=possum+, wallaby=wallabies, bandicoot+, quokka+, tasmaniandevil+=devil+, sugarglider+
+medium|farm|Name a farm crop|corn, wheat, rice, soybeans=soybean/soy, cotton, oats=oat, barley, hay, rye, sugarcane, potatoes=potato
+medium|math|Name a Roman numeral letter|i, v, x, l, c, d, m
+medium|music|Name a musical note letter|a, b, c, d, e, f, g
+medium|language|Name a part of speech|noun+, verb+, adjective+, adverb+, pronoun+, preposition+, conjunction+, interjection+, determiner+
+medium|sports|Name a winter sport|skiing=ski, snowboarding, skating=iceskating/figureskating, hockey, curling, sledding=sled/sledding, bobsled=bobsleigh, luge, biathlon
+medium|sports|Name a water sport|swimming=swim, surfing=surf, diving=dive, sailing=sail, kayaking=kayak/canoeing/canoe, rowing, waterskiing, snorkeling=snorkelling, paddleboarding, waterpolo
+medium|sports|Name a martial art|karate, judo, taekwondo, kungfu, aikido, jujitsu=jiujitsu, capoeira, kickboxing, muaythai
+medium|shapes|Name a four-sided shape|square+, rectangle+, rhombus=diamond/diamonds/rhombuses, trapezoid+=trapezium+, parallelogram+, kite+, quadrilateral+
+medium|food|Name a sandwich meat|ham, turkey, bologna=baloney, salami, pastrami, chicken, beef=roastbeef/cornedbeef, bacon
+medium|holidays|Name one of Santa's reindeer|dasher, dancer, prancer, vixen, comet, cupid, donner=donder, blitzen, rudolph
+medium|time|Name a month with 31 days|january=jan, march=mar, may, july=jul, august=aug, october=oct, december=dec
+
+# ---------------------------------------------------------------- hard (3-5 answers)
+hard|time|Name a season|spring, summer, autumn=fall, winter
+hard|games|Name a card suit|hearts=heart, diamonds=diamond, clubs=club, spades=spade
+hard|geography|Name an ocean|atlantic, pacific, indian, arctic, southern
+hard|transport|Name a color on a traffic light|red, yellow=amber, green
+hard|food|Name a basic taste|sweet, sour, salty=salt, bitter, umami
+hard|body|Name one of the five senses|sight=see/vision, hearing=hear, smell, taste, touch
+hard|science|Name a state of matter|solid+, liquid+, gas=gases, plasma
+hard|math|Name a type of triangle by its sides|equilateral, isosceles, scalene
+hard|directions|Name a cardinal direction|north, south, east, west
+hard|math|Name a basic math operation|addition=add/plus, subtraction=subtract/minus, multiplication=multiply/times, division=divide
+hard|earth|Name a layer of the Earth|crust, mantle, core
+hard|earth|Name a type of rock|igneous, sedimentary, metamorphic
+hard|money|Name a US coin|penny=pennies/cent+, nickel+, dime+, quarter+, dollar+
+hard|geography|Name a Great Lake|superior, michigan, huron, erie, ontario
+hard|weather|Name a kind of precipitation|rain, snow, sleet, hail, drizzle
+hard|math|Name a type of angle|acute, obtuse, right, straight, reflex
+hard|food|Name a part of an egg|yolk+, white+=albumen, shell+
+hard|space|Name a phase of the moon|new, full, crescent, gibbous, quarter
+hard|food|Name a meal of the day|breakfast, lunch, dinner=supper, brunch
+hard|nature|Name a stage in a butterfly's life|egg+, caterpillar+=larva=larvae, pupa=chrysalis/cocoon, butterfly=adult/butterflies
+hard|colors|Name a color on the US flag|red, white, blue
+hard|geography|Name a US time zone|eastern, central, mountain, pacific
+hard|sports|Name a swimming stroke|freestyle=crawl/frontcrawl, backstroke, breaststroke, butterfly
+hard|earth|Name a volcano's status|active, dormant, extinct
+hard|space|Name a type of galaxy|spiral, elliptical, irregular
+hard|games|Name a face card|jack+=knave, queen+, king+
+hard|earth|Name a layer of Earth's atmosphere|troposphere, stratosphere, mesosphere, thermosphere, exosphere
+hard|history|Name a president carved on Mount Rushmore|washington=george, jefferson=thomas, roosevelt=teddy/theodore, lincoln=abe/abraham
+hard|stories|Name a material in the Three Little Pigs' houses|straw, sticks=wood/twigs, bricks=brick
+hard|health|Name a food group|fruits=fruit, vegetables=vegetable/veggies, grains=grain, protein=proteins/meat, dairy
+hard|science|Name a classical element|earth, air=wind, fire, water
+hard|sports|Name a result of a game|win=won/victory, lose=loss/lost/defeat, draw=tie/tied
+hard|sports|Name a base in baseball|first=1st/1/firstbase, second=2nd/2/secondbase, third=3rd/3/thirdbase, home=homeplate/homebase
+hard|sports|Name an Olympic medal|gold, silver, bronze
+hard|body|Name a type of blood vessel|artery=arteries, vein+, capillary=capillaries
+hard|time|Name a month with 30 days|april=apr, june=jun, september=sept/sep, november=nov
+hard|math|Name a prime number below ten|two=2, three=3, five=5, seven=7
+hard|language|Name a letter in the word LARRY|l, a, r, y
+
+# ---------------------------------------------------------------- coin flip (exactly 2 answers)
+coin|games|Heads or tails?|heads=head, tails=tail
+coin|general|Yes or no?|yes=y/yeah/yep, no=n/nope
+coin|food|Sweet or salty?|sweet, salty
+coin|weather|Hot or cold?|hot, cold
+coin|time|Day or night?|day, night
+coin|directions|Left or right?|left, right
+coin|directions|Up or down?|up, down
+coin|animals|Cats or dogs?|cat=cats, dog=dogs
+coin|weather|Summer or winter?|summer, winter
+coin|general|Big or small?|big=large, small=little
+coin|colors|Black or white?|black, white
+coin|general|Fast or slow?|fast=quick, slow
+coin|transport|Stop or go?|stop, go
+coin|school|True or false?|true=t, false=f
+coin|math|Odd or even?|odd, even
+coin|space|Sun or moon?|sun, moon
+coin|nature|Land or sea?|land, sea=ocean
+coin|nature|Fire or ice?|fire, ice
+coin|travel|Beach or mountains?|beach, mountains=mountain
+coin|time|Sunrise or sunset?|sunrise, sunset
+coin|time|Saturday or Sunday?|saturday=sat, sunday=sun
+coin|school|Pen or pencil?|pen=pens, pencil=pencils
+coin|drinks|Tea or coffee?|tea, coffee
+coin|food|Pizza or burgers?|pizza=pizzas, burgers=burger/hamburger/hamburgers
+coin|weather|Spring or autumn?|spring, autumn=fall
+coin|sweets|Cake or pie?|cake=cakes, pie=pies
+coin|sweets|Chocolate or vanilla?|chocolate, vanilla
+coin|entertainment|Book or movie?|book=books, movie=movies/film/films
+coin|time|Past or future?|past, future
+coin|games|Chess or checkers?|chess, checkers=checker
+coin|animals|Lion or tiger?|lion=lions, tiger=tigers
+coin|food|Apple or banana?|apple=apples, banana=bananas
+coin|transport|Bus or train?|bus=buses, train=trains
+coin|transport|Plane or boat?|plane=airplane/planes, boat=boats/ship
+coin|music|Piano or guitar?|piano=pianos, guitar=guitars
+coin|space|Solar or lunar eclipse?|solar, lunar
+coin|time|Clockwise or counterclockwise?|clockwise, counterclockwise=anticlockwise
+coin|geography|Canada or Mexico?|canada, mexico
+coin|math|Numerator or denominator?|numerator, denominator
+coin|nature|High or low tide?|high, low

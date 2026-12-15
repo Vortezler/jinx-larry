@@ -1,0 +1,34 @@
+{
+  "name": "jinx-larry",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Don't Jinx Larry: a 3 to 6 player word-matching party game for Game Hub.",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:sql": "vitest run --config vitest.sql.config.ts",
+    "test:browser": "playwright test",
+    "lint:bank": "node scripts/lint-bank.ts",
+    "build:bank": "node scripts/expand-bank.ts",
+    "build:seed": "node scripts/build-seed.ts",
+    "check:seed": "node scripts/build-seed.ts --check",
+    "simulate": "node scripts/simulate.ts",
+    "backend:local": "node scripts/local-backend.ts"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.3",
+    "@playwright/test": "1.65.1",
+    "@types/node": "22.20.8",
+    "typescript": "7.0.2",
+    "vite": "8.3.8",
+    "vitest": "5.1.1"
+  }
+}

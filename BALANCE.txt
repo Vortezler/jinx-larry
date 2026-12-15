@@ -1,0 +1,29 @@
+Average points per question: Larry vs one normal player (ratio = Larry / normal)
+
+tier    model    3 players           4 players           5 players           6 players           pooled
+easy    uniform  0.88 v 1.95 (0.45)  1.28 v 1.99 (0.64)  1.73 v 2.03 (0.85)  2.17 v 2.07 (1.05)  0.75  <-- outside 15%
+easy    popular  2.22 v 1.86 (1.19)  3.25 v 1.93 (1.68)  4.38 v 1.99 (2.20)  5.37 v 2.05 (2.62)  1.92  <-- outside 15%
+easy    mixed    1.23 v 1.93 (0.64)  1.79 v 1.98 (0.90)  2.41 v 2.03 (1.19)  2.95 v 2.08 (1.42)  1.04
+medium  uniform  1.10 v 1.85 (0.60)  1.56 v 1.95 (0.80)  2.06 v 2.04 (1.01)  2.59 v 2.10 (1.23)  0.91
+medium  popular  1.87 v 1.73 (1.08)  2.60 v 1.83 (1.42)  3.37 v 1.92 (1.76)  4.18 v 1.98 (2.11)  1.59  <-- outside 15%
+medium  mixed    1.26 v 1.83 (0.69)  1.80 v 1.93 (0.94)  2.40 v 2.01 (1.20)  2.99 v 2.08 (1.44)  1.07
+hard    uniform  1.81 v 3.13 (0.58)  2.45 v 3.27 (0.75)  3.20 v 3.37 (0.95)  3.96 v 3.46 (1.15)  0.85
+hard    popular  2.50 v 2.82 (0.88)  3.28 v 2.95 (1.11)  4.21 v 3.03 (1.39)  5.15 v 3.10 (1.66)  1.26  <-- outside 15%
+hard    mixed    1.98 v 3.06 (0.65)  2.65 v 3.19 (0.83)  3.45 v 3.29 (1.05)  4.27 v 3.36 (1.27)  0.95
+coin    uniform  1.76 v 2.25 (0.78)  1.87 v 2.38 (0.79)  2.19 v 2.44 (0.90)  2.58 v 2.48 (1.04)  0.88
+coin    popular  2.11 v 2.01 (1.05)  2.30 v 2.09 (1.10)  2.62 v 2.16 (1.22)  3.04 v 2.19 (1.39)  1.19  <-- outside 15%
+coin    mixed    1.83 v 2.19 (0.84)  1.98 v 2.31 (0.86)  2.29 v 2.38 (0.96)  2.71 v 2.39 (1.13)  0.95
+
+Whole matches (Ramp, 5 rounds x 3 questions, 4000 matches per cell): points per question as Larry vs as a normal player
+uniform  3 players  Larry 1.26  normal 2.31  ratio 0.54  per player per match 29.4
+uniform  4 players  Larry 1.77  normal 2.41  ratio 0.73  per player per match 33.7
+uniform  5 players  Larry 2.34  normal 2.48  ratio 0.94  per player per match 36.8
+uniform  6 players  Larry 2.91  normal 2.54  ratio 1.15  per player per match 39.1
+popular  3 players  Larry 2.20  normal 2.14  ratio 1.03  per player per match 32.4
+popular  4 players  Larry 3.05  normal 2.24  ratio 1.36  per player per match 36.7
+popular  5 players  Larry 3.99  normal 2.31  ratio 1.72  per player per match 39.7
+popular  6 players  Larry 4.91  normal 2.37  ratio 2.07  per player per match 42.0
+mixed    3 players  Larry 1.50  normal 2.26  ratio 0.66  per player per match 30.1
+mixed    4 players  Larry 2.07  normal 2.36  ratio 0.87  per player per match 34.3
+mixed    5 players  Larry 2.74  normal 2.44  ratio 1.12  per player per match 37.5
+mixed    6 players  Larry 3.42  normal 2.51  ratio 1.37  per player per match 39.9
