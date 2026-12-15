@@ -90,7 +90,7 @@ What the simulation can and cannot do (full tables: `BALANCE.txt`):
 4. Push `add-jinx-larry` and open the hub pull request.
 5. Apply `20261215150000_jinx_larry_rooms.sql` to the hosted Supabase project.
 6. Set the hub's `VITE_ENABLE_JINX_LARRY` Actions variable to `true`, publish the hub, smoke test.
-7. Last, apply `20261215150500_enable_jinx_larry.sql` to set `playable=true`.
+7. Last, set `playable=true` for `jinx-larry` with a follow-up migration (the hub maintainer's step, see section 12).
 
 ## 10. Not verified here
 

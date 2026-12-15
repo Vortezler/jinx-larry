@@ -7,6 +7,10 @@ Each round one player is secretly **Larry**. Everyone answers a few one-word que
 * **Standard mode:** everybody knows who Larry is.
 * **Mystery mode:** only Larry knows. The others find out when the round ends.
 
+| Question | Reveal | Results |
+| --- | --- | --- |
+| ![A question in progress](docs/screenshots/question.png) | ![Answers revealed in groups](docs/screenshots/reveal.png) | ![Final results with awards](docs/screenshots/results.png) |
+
 ## How a match works
 
 1. The host creates a lobby in Game Hub, picks rounds (5, 10 or 15), questions per round (3 to 5), difficulty (Ramp, Easy, Medium, Hard, Coin flip or Chaos), seconds per question (10, 20 or 30) and the mode, then starts when at least three people are in.
