@@ -119,3 +119,18 @@ What the simulation can and cannot do (full tables: `BALANCE.txt`):
 | Hub scripts that need Docker, `psql` or other checkouts (`test:rooms`, `test:lobbies`, `test:upgrade`, `test:release`) | **Not run**: they cannot run in this environment (no Docker; `test:release` also wants the tic-tac-toe checkout). Nothing in them touches this change except the shared `dispatch_room_game`, which was diffed |
 
 Bugs the tests found along the way, all fixed: the awards `{"seats":null}` shape, a bogus bank alias, the sandboxed-form submit (section 7), and a spec helper that waited forever on an element that no longer existed.
+
+## 12. Release (approved by the user, 2026-12-15)
+
+The user asked to commit, push to a new repository, share it with `Kumori1313`, deploy to Pages and add the game to the hub.
+
+| Step | Result |
+| --- | --- |
+| Public repository | <https://github.com/Vortezler/jinx-larry> (public because Pages on a free account needs it). The blueprint file is not in it |
+| Share | `Kumori1313` invited as collaborator with write access |
+| GitHub Pages | <https://vortezler.github.io/jinx-larry/>, deployed by the Actions workflow |
+| Hub | Pull request <https://github.com/Kumori1313/game-hub/pull/5> from `Vortezler:add-jinx-larry` |
+
+One change from the plan above: `20261215150500_enable_jinx_larry.sql` was **removed** from the hub branch. In this hub the maintainer adds the enable migration when preparing a game for production (as for Last Shell), and shipping it in the same pull request would turn the row on with the first `db push`. `scripts/check-backend.mjs` gained the two new RPCs in its allowlist.
+
+Still for the hub maintainer: merge, apply the rooms migration, set `VITE_ENABLE_JINX_LARRY=true`, then enable the row. Still open for anyone: a playtest with people, and a run against real Supabase.
