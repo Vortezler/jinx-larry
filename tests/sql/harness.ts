@@ -31,8 +31,8 @@ export class Hub {
   readonly db: PGlite;
   private constructor(db: PGlite) { this.db = db; }
 
-  /** Replays all migrations. `playable` mirrors the enable migration, which is only applied after sign-off. */
-  static async open(playable = true): Promise<Hub> {
+  /** Replays all migrations. `playable` mirrors the enable migration. Pass null to keep whatever the hub migrations set. */
+  static async open(playable: boolean | null = true): Promise<Hub> {
     if (!existsSync(migrations)) throw new Error(`Hub migrations not found at ${migrations}. Set HUB_DIR.`);
     const db = new PGlite({ extensions: { pgcrypto } });
     await db.exec(bootstrap);
@@ -44,7 +44,7 @@ export class Hub {
       try { await db.exec(sql); }
       catch (error) { throw new Error(`${file}: ${(error as Error).message}`); }
     }
-    await db.exec(`update public.game_catalog set playable=${playable} where id='jinx-larry'`);
+    if (playable !== null) await db.exec(`update public.game_catalog set playable=${playable} where id='jinx-larry'`);
     return new Hub(db);
   }
 
